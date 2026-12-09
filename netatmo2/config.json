@@ -1,0 +1,29 @@
+{
+  "name": "Control by Sdomotica",
+  "version": "2024.12.0",
+  "slug": "sdomoticanetatmoapp",
+  "arch": ["aarch64"],
+  "description": "For Living Now Smart, Smarther2 X8002, Netatmo Valve, Netatmo Meteo",
+  "url": "https://www.facebook.com/sdomotica",
+   "webui": "http://[HOST]:[PORT:3402]",  
+  "startup": "application",
+  "boot": "auto",
+
+  "ports": {
+    "3402/tcp": 3402
+
+   },
+  "map": [
+    "share:rw",
+	"config:rw"
+  ],
+	"init": false,
+  "options": {},
+  "schema": {},
+  "hassio_api": true,
+  "homeassistant_api": true,
+  "host_network": true,
+  "hassio_role": "default",
+  "host_dbus": true
+
+}

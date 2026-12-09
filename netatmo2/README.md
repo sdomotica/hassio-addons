@@ -541,5 +541,6 @@ SOFTWARE.
 [license-shield]: https://img.shields.io/badge/license-Commercial-red.svg
 [manuale]: http://www.sdomotica.com/gateway2/Addon_Sdomotica_Netatmo2.pdf
 [scs1]: http://www.sdomotica.com/gateway2/netatmo1.jpg
-[img-ac]: images/livingnow-condizionatore.png
-[img-3588wc]: images/livingnow-3588wc.png
+[img-ac]: http://www.sdomotica.com/gateway2/livingnow-condizionatore.png
+[img-3588wc]: http://www.sdomotica.com/gateway2/livingnow-3588wc.png
+

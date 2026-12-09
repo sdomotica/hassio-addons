@@ -9,7 +9,7 @@
 
 > ℹ️ **Questo add-on integra il server F460.** L'integrazione locale con il protocollo SCS **non è disponibile sull'F460**: per quella serve un **F461** con l'add-on Sdomotica per SCS.
 
-![Server BTicino F460](images/f460.png)
+![Server BTicino F460](http://www.sdomotica.com/gateway2/f460.png)
 
 ---
 

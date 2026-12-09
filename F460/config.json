@@ -1,0 +1,29 @@
+{
+  "name": "F460 BTicino",
+  "version": "2024.12.1",
+  "slug": "sdomoticaf460",
+  "arch": ["aarch64"],
+  "description": "BTicino F460 integration using cloud",
+  "url": "https://www.facebook.com/sdomotica",
+   "webui": "http://[HOST]:[PORT:3403]",  
+  "startup": "application",
+  "boot": "auto",
+
+  "ports": {
+    "3402/tcp": 3403
+
+   },
+  "map": [
+    "share:rw",
+	"config:rw"
+  ],
+	"init": false,
+  "options": {},
+  "schema": {},
+  "hassio_api": true,
+  "homeassistant_api": true,
+  "host_network": true,
+  "hassio_role": "default",
+  "host_dbus": true
+
+}

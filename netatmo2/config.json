@@ -1,9 +1,9 @@
 {
-  "name": "Control by Sdomotica",
-  "version": "2024.12.0",
+  "name": "LivingNow Smart",
+  "version": "2024.12.1",
   "slug": "sdomoticanetatmoapp",
   "arch": ["aarch64"],
-  "description": "For Living Now Smart, Smarther2 X8002, Netatmo Valve, Netatmo Meteo",
+  "description": "For Zigbee Living Now Smart, Smarther2 X8002, Netatmo Valve, Netatmo Meteo",
   "url": "https://www.facebook.com/sdomotica",
    "webui": "http://[HOST]:[PORT:3402]",  
   "startup": "application",
